@@ -1,0 +1,48 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 872 >>
+stream
+BT /F1 11 Tf 48 780 Td 16 TL (Employee handbook) Tj
+T* () Tj
+T* (Welcome to Acme Studio. This is a fictional sample document for the Folio demo.) Tj
+T* () Tj
+T* (Time off and leave policy) Tj
+T* (Full-time employees receive 24 days of paid annual leave, plus public holidays. ) Tj
+T* (Submit a leave request in the HR portal at least 5 business days before your ) Tj
+T* (planned time off. Your manager approves the request. Up to 5 unused days may roll ) Tj
+T* (over to the next calendar year.) Tj
+T* () Tj
+T* (Remote work) Tj
+T* (Our team works in a hybrid model: three days in the studio and two days remotely ) Tj
+T* (each week. Core collaboration hours are 10 am to 3 pm.) Tj
+T* () Tj
+T* (Benefits) Tj
+T* (Employees receive health insurance, a yearly learning budget of $1,000, and a $500 ) Tj
+T* (home office allowance. Contact people@acme.example for support.) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1234
+%%EOF

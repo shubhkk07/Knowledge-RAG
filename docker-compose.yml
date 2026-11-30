@@ -1,0 +1,26 @@
+services:
+  postgres:
+   image: pgvector/pgvector:pg17
+   container_name: pgvector-local
+   environment:
+     POSTGRES_USER: postgres
+     POSTGRES_PASSWORD: 1234
+     POSTGRES_DB: vector-db
+   ports:
+     - "5434:5432"
+   volumes:
+     - pgdata:/var/lib/postgresql/data
+   restart: unless-stopped
+
+  s3mock:
+    image: adobe/s3mock:latest
+    container_name: s3mock
+    ports:
+      - "9090:9090"
+      - "9091:9091"
+    environment:
+      - initialBuckets=my-local-bucket
+
+
+volumes:
+  pgdata:

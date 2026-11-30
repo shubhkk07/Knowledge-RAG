@@ -1,0 +1,45 @@
+spring:
+  application:
+    name: voiceagent
+  main:
+    allow-bean-definition-overriding: true
+
+  file:
+    upload-dir: "./uploads"
+
+  ai:
+    openai:
+      api-key: ${OPENROUTER_API_KEY}
+      base-url: https://openrouter.ai/api/v1
+      chat:
+        model: openrouter/free
+      embedding:
+        base-url: https://openrouter.ai/api/v1
+        api-key: ${OPENROUTER_API_KEY}
+        model: nvidia/nemotron-3.5-embed-1b:free
+        dimensions: 1536
+
+    vectorstore:
+      pgvector:
+        initialize-schema: true
+        dimensions: 1536
+
+  # Normal application database
+  datasource:
+    url: jdbc:postgresql://localhost:5432/voiceagent
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+app:
+  vector:
+    datasource:
+      url: jdbc:postgresql://localhost:5434/vector-db
+      username: postgres
+      password: ${vectorPassword}
+      driver-class-name: org.postgresql.Driver
+
+jwt:
+  secret:
+    key: ${JWT_KEY}
